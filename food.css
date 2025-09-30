@@ -1,0 +1,370 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 300;
+    line-height: 1.4;
+}
+header{
+    position: sticky;
+    background-color: white;
+    box-shadow: 5px 5px 5px rgb(0,0,0,0.5);
+    top: 0;
+    z-index: 1;
+}
+
+.container{
+    max-width: 1200px;
+    margin: 0px auto;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+nav a{
+    text-decoration: none;
+    color: black;
+    font-weight: 5px;
+}
+nav ul  {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+nav ul a li:hover{
+    background-color: #32eb0d;
+}
+.icon{
+ display: flex;
+ gap:30px;
+ font-size: 20px;
+}
+.icon i:hover{
+    color: #32eb0d;
+}
+.icon i{
+    cursor: pointer;
+}
+/*----main-----*/
+.main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.main-content{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+.main-content h1{
+    font-size: 60px;
+}
+.btn{
+    align-self:flex-start;
+    padding: 10px;
+    background-color: rgb(8, 248, 8);
+    border: none;
+}
+.btn:hover{
+    background-color: blueviolet;
+}
+
+span{
+    color: rgb(235, 47, 14);
+    font-size: 60px;
+}
+
+
+/*-----Menu------*/
+
+.menu{
+    width: 100%;
+    padding: 70px 0;
+}
+.menu h1{
+    font-size: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 30px;
+    gap: 20px;
+}
+.menu .menu_box{
+    width: 95%;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr ;
+    gap: 40px;
+}
+.menu .menu_box .menu_card{
+    width: 325px;
+    height: 480px;
+    padding-top: 10px;
+    margin-bottom: 20px;
+    box-shadow: 0 0 10px rgb(0,0,0,0.2);
+
+}
+.menu .menu_box .menu_card .menu_image{
+    width: 300px;
+    height: 245px;
+    margin: 0 auto;
+    overflow: hidden;
+}
+.menu .menu_box .menu_card .menu_image img{
+    width:100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transition: 0.3s;
+
+}
+.menu .menu_box .menu_card .menu_image:hover img{
+    transform: scale(1.1);
+}
+.menu .menu_box .menu_card .small_card i{
+    width: 45px;
+    height: 45px;
+    float: right;
+    position: relative;
+    top: -240px;
+    right: 1px;
+    opacity: 1;
+    border-radius: 7px;
+    
+
+}
+.menu .menu_box .menu_card .small_card:hover i{
+    color: gold;
+}
+.menu .menu_box .menu_card .menu_info h2{
+    width: 60%;
+    text-align: center;
+    margin: 10px auto 10px auto;
+    font-size: 25px;
+    color: rgb(235, 47, 14);
+} 
+.menu .menu_box .menu_card .menu_info p{
+    text-align: center;
+    margin-top: 8px;
+    line-height: 21px;
+}
+.menu .menu_box .menu_card .menu_info h3{
+    text-align: center;
+    margin-top: 10px;
+}
+.menu .menu_box .menu_card .menu_info .menu_icon{
+    color: rgb(255, 255, 0);
+    text-align: center;
+    margin: 10px 0 10px 0;
+}
+.menu .menu_box .menu_card .menu_info .menu_btn{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    color: white;
+    background-color: black;
+    padding: 8px 10px;
+    margin: 0 80px;
+    transition: 0.3s;
+    border-radius: 5px;
+}
+
+
+/*----gallary----*/
+.gallary{
+    width:100% ;
+    padding:70px 0;
+
+}
+.gallary h1{
+    font-size: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+.gallary .gallary_image_box{
+    width: 95%;
+    margin: 10px auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-gap: 10px;
+}
+.gallary .gallary_image_box .gallary_img{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: black;
+}
+.gallary .gallary_image_box .gallary_img img{
+    width: 100%;
+    transition: 0.3s;
+}
+.gallary .gallary_image_box .gallary_img:hover img{
+    opacity: 0.4;
+}
+.gallary .gallary_image_box .gallary_img h3{
+    position: absolute;
+    font-size: 35px;
+    margin-bottom: 130px;
+    color:gold; 
+    opacity: 0;
+    transition: 0.3s;
+    z-index:5;
+}
+.gallary .gallary_image_box .gallary_img:hover h3{
+    opacity: 1;
+} 
+.gallary .gallary_image_box .gallary_img p{
+    position: absolute;
+    width: 400px;
+    margin-top: 30px;
+    text-align: center;
+    color: white;
+    line-height: 22px;
+    z-index: 5;
+    opacity: 0;
+    transition: 0.3s;
+}
+.gallary .gallary_image_box .gallary_img:hover p{
+    opacity: 1;
+}
+.gallary .gallary_image_box .gallary_img .gallary_btn{
+    position: absolute;
+    margin-top: 180px;
+    color: black;
+    background-color: gold;
+    padding: 7px 25px;
+    text-decoration: none;
+    opacity: 0;
+    transform: translateY(45px);
+    z-index: 5;
+    transition: 0.3s;
+}
+.gallary .gallary_image_box .gallary_img:hover .gallary_btn{
+    opacity: 1;
+    transform: translateY(0);
+
+}
+
+
+/*-----oder-----*/
+.order h1{
+    font-size: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 30px;
+    gap: 20px;
+
+}
+.order .order_main{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.order .order_main .order_image img{
+    width: 500px;
+    height: 400px;
+}
+.order .order_main form{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-gap: 0 10px;
+}
+.order .order_main form .input p{
+    line-height: 25px;
+}
+.order .order_main form .input input{
+    width: 300px;
+    height: 35px;
+    padding: 0 10px;
+    border: 2px solid #cccccc;
+    background:#eeeeee ;
+    outline: none;
+    border-radius: 3px;
+}.order .order_main form .input input:focus{
+   border: 2px solid yellow;
+}
+
+.order .order_main form .order_btn{
+    padding: 10px 0;
+    background-color: gold;
+    color: white;
+    width: 40%;
+    text-align: center;
+    margin-top: 20px;
+    text-decoration: none;
+}
+
+
+/*--footer--*/
+
+footer{
+    width: 100%;
+    padding: 30px 0 0 20px;
+    background: #eeeeee;
+}
+
+footer .footer_main{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+}
+
+footer .footer_main .footer_tag{
+    text-align: center;
+}
+footer .footer_main .footer_tag h2{
+    color: black;
+    margin-bottom: 25px;
+    font-size: 30;
+}
+footer .footer_main .footer_tag p{
+    margin:10px 0 ;
+
+}
+footer .footer_main .footer_tag i{
+    margin: 0 5px;
+    cursor: pointer;
+}
+footer .footer_main .footer_tag i:hover{
+    color:rgb(5, 241, 76);
+}
+
+
+@media  (max-width: 600px){
+    
+    .container{
+        flex-direction: column;
+    }
+    nav ul{
+        flex-direction: column;
+    }
+    .main{
+        flex-direction: column;
+    }
+    .order_main{
+        flex-direction: column;
+
+    }
+}
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
